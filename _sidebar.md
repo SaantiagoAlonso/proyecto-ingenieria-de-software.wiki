@@ -4,3 +4,7 @@
 ----------
 ## Análisis
 * [Requerimientos](requerimientos)
+* [Casos de uso](Casos-de-Uso)
+---------
+## Diseño UML
+* [Diseño UML](Diseño-UML)
