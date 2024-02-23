@@ -2,7 +2,7 @@ El banco DINER ha ingresado como nueva entidad en la ciudad y quiere implementar
 sistema que le permita al cliente generar una cita para brindar a sus clientes servicios.
 Actualmente cuenta con 4 sedes en la ciudad una en la zona centro, otra en zona norte,
 otra en la zona sur y la última en el aeropuerto. Los clientes pueden solicitar una cita con
-un tiempo mínimo de 1 hora antes de abrir, y puede solicitar servicio de caja, asesoría, obtener nuevos
+un tiempo mínimo de 1 hora, y puede solicitar servicio de caja, asesoría, obtener nuevos
 productos.
 
 En cada sede se cuenta con 3 cajeros para transacciones caja y 3 para cada uno de los
