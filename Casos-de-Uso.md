@@ -2,7 +2,7 @@
 |--------|-------------|----------------|
 |[CU-01](Caso-de-uso-#1)|Registrar Cliente | Alta|
 |[CU-02](Caso-de-uso-#2)|Solicitar Cita| Alta|
-|[CU-03](Caso-de-uso-#3)|Verificar Disponibilidad| |
+|[CU-03](Caso-de-uso-#3)|Verificar Disponibilidad| alta|
 |[CU-04](Caso-de-uso-#4)|Asignar Turno | |
 |[CU-05](Caso-de-uso-#5)|Enviar Confirmación por Correo Electrónico | |
 |[CU-06](Caso-de-uso-#6)|Cerrar Cita | |
