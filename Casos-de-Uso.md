@@ -1,6 +1,6 @@
 |Código | Nombre Corto| Prioridad|
 |--------|-------------|----------------|
-|[CU-02](Caso de uso #2)|Registrar Cliente | |
+|[CU-02](Caso-de-uso-2)|Registrar Cliente | |
 |CU-02| | |
 |CU-03| | |
 |CU-04| | |
