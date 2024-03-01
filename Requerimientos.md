@@ -1,7 +1,7 @@
 | Código | Descripción                       | rol |Usuario Funcional|
 |------|--------------------------------- |----|-----------------|
 |RQ-01 |Se necesita pedir al cliente los siguientes datos: Correo electrónico, Nombre, Identificación, después de recibir los datos el cliente tendrá habilitada la opción de elegir la hora y lugar de la cita, después se enviara un correo de confirmación al correo electrónico ya proporcionado por el cliente |Cliente |Giovanny Briceño|
-|RQ-02 |El sistema debe asignar automáticamente turnos a los clientes basándose en la disponibilidad de empleados y la duración de las atenciones. |Sistema |Giovanny Briceño|
+|RQ-02 |El sistema debe asignar correctamente los turnos a los clientes basándose en la sede y hora especificada por el cliente y la disponibilidad de empleados y la duración de las atenciones. |Sistema |Giovanny Briceño|
 |RQ-03|el sistema debe permitir a los clientes programar citas con al menos 1 hora de anticipación de la hora seleccionada por el cliente y la vez evitar horarios ocupados |Sistema |Giovanny Briceño|
 |RQ-04|El sistema debe permitir al empleado manejar su estado de operación (libre/ocupado) para poder asignarle citas de clientes del banco|Empleado| Giovanny Briceño|
 |RQ.05|El sistema no debe asignar citas fuera del horario de atención (8am-4pm), ni tampoco en horarios ocupados por otros clientes|Sistema|Giovanny Briceño|
