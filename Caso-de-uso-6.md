@@ -1,11 +1,22 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Cerrar Cita|
-| Descripción | Este caso de uso permite al empleado cerrar una cita después de brindar el servicio correspondiente.|
-| Datos salida | Confirmación de cierre de cita.|
-| Actor | Empleado|
-| Requerimiento base | El sistema debe permitir a los empleados cerrar una cita después de brindar el servicio correspondiente.|
-| Precondiciones | El empleado ha brindado el servicio al cliente.
-La cita está en estado abierto.|
-| Postcondiciones | La cita se marca como cerrada en el sistema.|
+| Nombre | Terminar Cita|
+| Descripción | El empleado puede terminar una cita después de brindar el servicio correspondiente y volver a entrar en estado disponible.|
+| Datos salida | Confirmación de fin de la cita.|
+| Actor | Empleado |
+| Requerimiento base | RQ-06 |
+| Precondiciones | El empleado esta en estado ocupado.|
+| Postcondiciones | La cita se marca como terminada.|
 | Mockup| N/A|
+
+## FLUJO
+|Actor |Sistema |
+|-----|----|
+|1. Da clic en el botón terminar cita.|  |
+|    |2. Marcar la cita como terminada.|
+|   |3. Cambiar el estado del empleado como disponible.|
+
+## EXCEPCIONES
+|pasos|solucion|
+|---|---|
+|1. Desconexión con el sistema. | Generar una advertencia de desconexión.|
