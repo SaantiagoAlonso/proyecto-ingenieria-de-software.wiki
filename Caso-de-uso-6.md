@@ -1,7 +1,8 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Terminar Cita|
-| Descripción | El empleado puede terminar una cita después de brindar el servicio correspondiente y volver a entrar en estado disponible.|
+| Autor | Daniel Andrade |
+| Nombre | Terminar Cita |
+| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente lo vuelve a marcar en estado disponible.|
 | Datos salida | Confirmación de fin de la cita.|
 | Actor | Empleado |
 | Requerimiento base | RQ-06 |
