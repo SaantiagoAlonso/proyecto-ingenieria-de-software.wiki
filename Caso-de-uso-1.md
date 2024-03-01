@@ -1,10 +1,16 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Registrar Cliente|
-| Descripción | Permitir a un cliente registrarse en el sistema proporcionando la información necesaria para poder solicitar citas y recibir servicios del banco.|
+| Descripción | Permitir a un cliente registrarse en el sistema proporcionando la siguiente información (Nombre Completo, Numero de Identificación) |
 | Datos salida | Confirmación de registro exitoso|
 | Actor | Cliente|
 | Requerimiento base | RQ-01|
 | Precondiciones | N/A|
-| Postcondiciones | N/A|
+| Postcondiciones | |
 | Mockup| N/A|
+
+## Flujo
+|actor|sistema|
+|----|----|
+|1. El usuario diligencia el formulario | |
+|  |  2. El sistema valida |
