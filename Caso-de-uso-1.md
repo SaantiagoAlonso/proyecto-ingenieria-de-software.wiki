@@ -14,3 +14,10 @@
 |----|----|
 |1. El usuario diligencia el formulario | |
 |  |  2. El sistema valida |
+||3. permite generar citas |
+
+----------
+## excepciones
+|pasos|solucion|
+|-----|--------|
+|2.no valida |Generar un mensaje ("datos no validos") permanece en el formulario de diligenciar|
