@@ -8,3 +8,16 @@
 | Precondiciones | haber transcurrido tres minutos|
 | Postcondiciones ||
 | Mockup| N/A|
+
+-------
+## Flujo
+
+|Actor|sistema|
+|-------------------|-----------------|
+||1. el sistema contabiliza 3 minutos | 
+||2. el sistema cierra la cita ,cambia el estado de la cita| 
+
+----------
+## excepciones
+|pasos|solucion|
+|-----|--------|
