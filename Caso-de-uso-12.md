@@ -4,7 +4,7 @@
 | Descripción |el cliente al haber generado la cita y confirmado los datos para la misma el sistema debe almacenar los datos (hora,servicio,sede,nombre del cliente ,correo , tipo de servicio)|
 | Datos salida | Confirmación de registro exitoso|
 | Actor |sistema |
-| Requerimiento base | |
+| Requerimiento base | RQ-04, RQ-06
 | Precondiciones |el cliente debe haber estar registrado y debe haber generado la cita|
 | Postcondiciones | |
 | Mockup| N/A|
