@@ -8,3 +8,4 @@
 |RQ-06|Los empleados deben poder cambiar de estado la cita durante y después de brindar el servicio, Si un empleado no cambia el estado de la cita en un plazo de 3 minutos, el sistema debe cerrar automáticamente la cita y pasar a la siguiente. | empleado | Giovanny Briceño|
 |RQ-07 |El sistema debe contabilizar: el numero de citas atendidas (tipo de cita y empleado asignado) y el tiempo promedio de duración de cita por cada sede. | Sistema| Giovanny Briceño|
 |RQ-08 |realizar un reporte en el que se registre el servicio más utilizado por sede. El tiempo promedio de las atenciones por servicio por sede, el empleado que más citas atiende y el que menos; identificando el servicio prestado. |empleado| Giovanny Briceño|
+|RQ-09| el sistema debe enviar un correo de confirmación al  cliente después de haber generado la cita indicando fecha, hora y sede |sistema |Giovanny Briceño|  
