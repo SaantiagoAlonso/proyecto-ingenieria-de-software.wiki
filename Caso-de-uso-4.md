@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Asignar Turno|
-| Descripción | Este caso de uso permite al sistema asignar automáticamente un turno al cliente basándose en la disponibilidad de empleados y la duración estimada del servicio.|
+| Nombre | Seleccionar cita|
+| Descripción | Permite al cliente seleccionar una hora para la cita. |
 | Datos salida | Confirmación de asignación de turno. Detalles del turno asignado (hora, servicio, sede, empleado).|
 | Actor | Sistema|
 | Requerimiento base ||
