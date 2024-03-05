@@ -11,5 +11,6 @@
 |[CU-09](Caso-de-uso-9)|Cerrar Cita | Alta|
 |[CU-10](Caso-de-uso-10)|Generar Reportes | Alta|
 |[CU-11](Caso-de-uso-11)|Identificar Empleados Destacados | Media|
-
+|[CU-12](Caso-de-uso-12)|reservar cita en la base de datos| Alta |
+|[CU-13](Caso-de-uso-13)|asignar turno a empleado | Alta |
 
