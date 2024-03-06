@@ -1,23 +1,22 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | asignar turno a empleado |
-| Descripción |El sistema obtiene información sobre las citas programadas y, teniendo en cuenta la disponibilidad del empleado, asignar la cita  |
-| Datos salida ||
-| Actor | Sistema|
-| Requerimiento base |RQ-08|
-| Precondiciones | disponibilidad de empleado, tener citas programadas|
-| Postcondiciones | |
+| Nombre | Terminar Cita |
+| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente lo vuelve a marcar en estado disponible.|
+| Datos salida | Confirmación de fin de la cita.|
+| Actor | Empleado |
+| Requerimiento base | RQ-06 |
+| Precondiciones | El empleado esta en estado ocupado.|
+| Postcondiciones | La cita se marca como terminada.|
 | Mockup| N/A|
 
-## Flujo
-|actor|sistema|
-|----|----|
-| |1.sistema comprueba empleados disponibles |
-|  |  2. El sistema obtiene información de citas programadas |
-||3. el sistema asigna la cita al empleado  |
+## FLUJO
+|Actor |Sistema |
+|-----|----|
+|1. Da clic en el botón terminar cita.|  |
+|    |2. Marcar la cita como terminada.|
+|   |3. Cambiar el estado del empleado como disponible.|
 
-----------
-## excepciones
+## EXCEPCIONES
 |pasos|solucion|
-|-----|--------|
-|||
+|---|---|
+|1. Desconexión con el sistema. | Generar una advertencia de desconexión.|
