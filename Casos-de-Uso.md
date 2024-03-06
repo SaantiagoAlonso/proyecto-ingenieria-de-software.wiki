@@ -12,7 +12,7 @@
 |[CU-10](Caso-de-uso-10)|Notificar Cierre Automático de Cita | Media|
 |[CU-11](Caso-de-uso-11)|Inicio cita | Alta|
 |[CU-12](Caso-de-uso-12)|Cambio de estado| Alta|
-|[CU-13](Caso-de-uso-13)|Cerrar Cita | Alta|
+|[CU-13](Caso-de-uso-13)|Terminar Cita | Alta|
 |[CU-14](Caso-de-uso-14)|Generar reporte del servicio mas usado por sede| Alta|
 |[CU-15](Caso-de-uso-15)|Generar reporte del tiempo promedio de cita por sede| Alta|
 |[CU-16](Caso-de-uso-16)|Generar reporte del empleado que mas citas atiende por servicio| Media|
