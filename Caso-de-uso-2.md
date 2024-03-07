@@ -2,26 +2,26 @@
 |--------|-----------|
 | Nombre | Solicitar Cita|
 | Descripción | Permitir al cliente solicitar una cita para recibir servicios, el cliente podrá escoger la sede y servicio.|
-| Datos salida | Horarios disponibles para la cita seleccionada.|
+| Datos salida | N/A|
 | Actor | Cliente|
 | Requerimiento base |RQ-03 |
-| Precondiciones |El cliente debe estar autenticado|
-| Postcondiciones | Se registra la solicitud de cita en el sistema, El cliente recibe una confirmación de la solicitud de cita , se reserva el turno y la hora|
+| Precondiciones | El cliente debe estar autenticado.|
+| Postcondiciones | Se genera una solicitud para ver la disponibilidad de horarios.|
 | Mockup| N/A|
 
 -------
 ## Flujo
 
-|Actor|sistema|
+|Actor|Sistema|
 |-------------------|-----------------|
-|1.hace clic sobre botón generar cita||  
-||2.se genera una ventana para que el cliente pueda determinar sede, hora y servicio|
+|1. Hace clic sobre botón generar cita||  
+||2. Se genera una ventana para que el cliente pueda determinar sede, hora y servicio|
 |3. Hace clic sobre confirmar cita||
-||4.se genera una ventana con texto "cita asignada,hora:00:00,sede:"",serviico:""|
-||5. el sistema reserva la hora|
+||4. Se genera una ventana con texto "cita asignada,hora:00:00,sede:"",serviico:""|
+||5. El sistema reserva la hora|
 
 ----------
-## excepciones
-|pasos|solucion|
+## Excepciones
+|Pasos| Solución|
 |-----|--------|
-|2.no se genera la ventana para determinar sede, hora y servicio|Generar un mensaje en un popup("sistema caído intente mas tarde ")|
+|2. No se genera la ventana para determinar sede, hora y servicio|Generar un mensaje en un popup("sistema caído intente mas tarde ")|
