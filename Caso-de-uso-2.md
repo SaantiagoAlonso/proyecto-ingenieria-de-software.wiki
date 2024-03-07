@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Solicitar Cita|
-| Descripción | Este caso de uso permite a un cliente solicitar una cita para recibir servicios el cliente podrá escoger la sede y servicio.|
+| Descripción | Permitir al cliente solicitar una cita para recibir servicios, el cliente podrá escoger la sede y servicio.|
 | Datos salida | Horarios disponibles para la cita seleccionada.|
 | Actor | Cliente|
 | Requerimiento base |RQ-02 |
