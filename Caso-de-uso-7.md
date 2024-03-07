@@ -1,12 +1,12 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | |
-| Descripción | |
+| Nombre | Reservar Cita en base de datos|
+| Descripción | El sistema recibe la información de la cita programada y la almacena en persistencia.|
 | Datos salida | |
 | Actor | Sistema |
-| Requerimiento base | |
-| Precondiciones | |
-| Postcondiciones ||
+| Requerimiento base | RQ-06|
+| Precondiciones | Un cliente genero una cita. |
+| Postcondiciones | Queda la cita en persistencia. |
 | Mockup| N/A|
 
 -------
@@ -14,11 +14,11 @@
 
 |Actor|sistema|
 |-------------------|-----------------|
-|||
+| | |
 
 
 ----------
-## excepciones
-|pasos|solucion|
+## Excepciones
+| Pasos| Solución|
 |-----|--------|
 ||
