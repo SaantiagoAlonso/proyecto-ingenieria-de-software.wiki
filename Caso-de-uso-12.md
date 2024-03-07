@@ -4,7 +4,7 @@
 | Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente lo vuelve a marcar en estado disponible.|
 | Datos salida | Confirmación de fin de la cita.|
 | Actor | Empleado |
-| Requerimiento base | RQ-06 |
+| Requerimiento base | RQ-11 |
 | Precondiciones | El empleado esta en estado ocupado.|
 | Postcondiciones | La cita se marca como terminada.|
 | Mockup| N/A|
