@@ -23,3 +23,4 @@
 ## Excepciones
 | Pasos| Solución|
 |-----|--------|
+|1. no se muestran horarios|se genera un mensaje "no hay disponibilidad de citas"|
