@@ -4,7 +4,7 @@
 | Descripción | Permitir al cliente solicitar una cita para recibir servicios, el cliente podrá escoger la sede y servicio.|
 | Datos salida | Horarios disponibles para la cita seleccionada.|
 | Actor | Cliente|
-| Requerimiento base |RQ-02 |
+| Requerimiento base |RQ-03 |
 | Precondiciones |El cliente debe estar autenticado|
 | Postcondiciones | Se registra la solicitud de cita en el sistema, El cliente recibe una confirmación de la solicitud de cita , se reserva el turno y la hora|
 | Mockup| N/A|
