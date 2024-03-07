@@ -4,7 +4,7 @@
 |[CU-02](Caso-de-uso-2)|Solicitar Cita| Alta|
 |[CU-03](Caso-de-uso-3)|Verificar Disponibilidad| Alta|
 |[CU-04](Caso-de-uso-4)|Seleccionar cita| Alta|
-|[CU-05](Caso-de-uso-5)|Asignar Turno | Alta|
+|[CU-05](Caso-de-uso-5)|Generar Turno | Alta|
 |[CU-06](Caso-de-uso-6)|Confirmación de Cita| Media|
 |[CU-07](Caso-de-uso-7)|Reservar cita en la base de datos| Alta |
 |[CU-08](Caso-de-uso-8)|Asignar turno a empleado | Alta |
