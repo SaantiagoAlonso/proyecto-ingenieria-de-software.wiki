@@ -12,13 +12,13 @@
 -------
 ## Flujo
 
-|Actor|sistema|
+|Actor| Sistema|
 |-------------------|-----------------|
 |||
 
 
 ----------
-## excepciones
-|pasos|solucion|
+## Excepciones
+| Pasos| Solución|
 |-----|--------|
 ||
