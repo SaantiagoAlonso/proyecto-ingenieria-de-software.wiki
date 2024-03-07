@@ -2,22 +2,24 @@
 |--------|-----------|
 | Nombre | Seleccionar cita|
 | Descripción | Permite al cliente seleccionar una hora para la cita. |
-| Datos salida | Confirmación de asignación de turno. Detalles del turno asignado (hora, servicio, sede, empleado).|
+| Datos salida | Detalles del turno asignado (hora, servicio, sede, empleado).|
 | Actor | Cliente|
-| Requerimiento base ||
-| Precondiciones | El cliente ha solicitado una cita, La disponibilidad de horarios ha sido confirmada.|
+| Requerimiento base |RQ-06|
+| Precondiciones | El sistema ya genero los horarios disponibles|
 | Postcondiciones | En persistencia se reserva el espacio de la cita|
 | Mockup| N/A|
 
 -------
 ## Flujo
 
-|Actor|sistema|
+|Actor|Sistema|
 |-------------------|-----------------|
-|||  
+||1. El sistema muestra los horarios.|
+|2. El cliente elije el que mas guste||
+||3. El sistema recibe esa información y la guarda en persistencia|  
 
 
 ----------
-## excepciones
-|pasos|solucion|
+## Excepciones
+| Pasos| Solución|
 |-----|--------|
