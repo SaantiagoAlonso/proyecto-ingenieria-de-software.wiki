@@ -20,4 +20,4 @@
 ## excepciones
 |pasos|solucion|
 |-----|--------|
-|2.no valida |Generar un mensaje ("datos no validos") permanece en el formulario de diligenciar|
+|2.no valida |Generar un mensaje ("datos no validos") revise los campos de información|
