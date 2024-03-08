@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Asignar turno|
-| Descripción | El sistema le asigna una cita a un empleado disponible en ese horario.|
+| Nombre | Generar turno|
+| Descripción | El sistema recopila la información del turno generada por el cliente y la guarda en la base de datos del sistema. |
 | Datos salida | |
 | Actor | Sistema |
 | Requerimiento base | RQ-08 |
@@ -9,3 +9,14 @@
 | Postcondiciones | Un empleado queda con una cita |
 | Mockup| N/A|
 
+-------
+## Flujo
+
+|Actor|Sistema|
+|-------------------|-----------------|
+|||
+
+----------
+## Excepciones
+|Pasos| Solución|
+|-----|--------|
