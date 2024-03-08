@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Generar turno|
-| Descripción | El sistema recopila la información del turno generada por el cliente y la guarda en la base de datos del sistema. |
+| Descripción | El sistema recopila la información del turno generada por el cliente. |
 | Datos salida | |
 | Actor | Sistema |
 | Requerimiento base | RQ-08 |
