@@ -2,6 +2,7 @@
 |--------|-----------|
 | Nombre | Verificar Disponibilidad|
 | Descripción | El sistema verifica la disponibilidad de horarios buscando en la base de datos del sistema los horarios que se encuentren ocupados para un servicio y una sede seleccionados por el cliente al solicitar una cita.|
+| Datos Entrada |sede seleccionada por el cliente (norte, sur, centro o aeropuerto) y servicio( servicio de caja, asesoría, obtener nuevos productos.)|
 | Datos salida |horarios disponibles y Confirmación de disponibilidad.|
 | Actor | Sistema |
 | Requerimiento base | RQ-03/4|
