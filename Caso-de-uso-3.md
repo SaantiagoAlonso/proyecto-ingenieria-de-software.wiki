@@ -1,8 +1,8 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Verificar Disponibilidad|
-| Descripción | El sistema verifica la disponibilidad de horarios para un servicio y una sede seleccionados por el cliente al solicitar una cita.|
-| Datos salida | Confirmación de disponibilidad.|
+| Descripción | El sistema verifica la disponibilidad de horarios buscando en la base de datos del sistema los horarios que se encuentren ocupados para un servicio y una sede seleccionados por el cliente al solicitar una cita.|
+| Datos salida |horarios disponibles y Confirmación de disponibilidad.|
 | Actor | Sistema |
 | Requerimiento base | RQ-03/4|
 | Precondiciones | El cliente ha solicitado una cita, Se ha seleccionado un servicio y una sede.|
