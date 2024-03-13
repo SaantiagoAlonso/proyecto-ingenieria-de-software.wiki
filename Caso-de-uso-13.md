@@ -1,22 +1,22 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Terminar Cita |
-| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente lo vuelve a marcar en estado disponible.|
-| Datos salida | Confirmación de fin de la cita.|
+| Nombre | Generar reporte del servicio mas usado por sede |
+| Descripción |El sistema busca en persistencia los servicios mas utilizados en cada sede y devuelve esta información para ser mostrada en pantalla en la sección de informes |
+| Datos salida | servicio mas utilizado en cada sede |
 | Actor | Empleado |
 | Requerimiento base | RQ-06 |
-| Precondiciones | El empleado esta en estado ocupado.|
-| Postcondiciones | La cita se marca como terminada.|
+| Precondiciones |debe haber datos en persistencia sobre las citas (servicio y sede )|
+| Postcondiciones | |
 | Mockup| N/A|
 
 ## FLUJO
 |Actor |Sistema |
 |-----|----|
-|1. Da clic en el botón terminar cita.|  |
-|    |2. Marcar la cita como terminada.|
-|   |3. Cambiar el estado del empleado como disponible.|
+|1. Da clic informes |  |
+|    |2.el sistema realiza la búsqueda en persistencia|
+|   |3. el sistema devuelve los datos y se muestran en pantalla  |
 
 ## EXCEPCIONES
 |pasos|solucion|
 |---|---|
-|1. Desconexión con el sistema. | Generar una advertencia de desconexión.|
+|3.no se muestra nada en pantalla  |4. se muestra un mensaje en pantalla ("no hay datos suficientes")|
