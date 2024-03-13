@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Terminar Cita |
-| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente vuelve a marcar al empleado en estado disponible.|
+| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente guarda los datos relacionados con la cita como nombre del empleado que atendió la cita, identificación del empleado, duración de la cita,observaciones  posteriormente el sistema  vuelve a marcar al empleado en estado disponible.|
 | Datos salida | Confirmación de fin de la cita.|
 | Actor | Empleado |
 | Requerimiento base | RQ-11 |
