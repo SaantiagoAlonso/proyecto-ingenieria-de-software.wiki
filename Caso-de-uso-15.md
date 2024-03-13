@@ -1,8 +1,8 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Generar Reportes|
-| Descripción | Este caso de uso permite con la información recopilada por el sistema generar un reporte el cual especifique el servicio más utilizado por sede, El tiempo promedio de las atenciones por servicio por sede,Identificar el empleado que más citas atiende y el que menos ,identificar el servicio mas prestado por sede |
-| Datos salida |tiempo promedio de las atenciones por servicio,empleado que más citas atiende,empleado que menos citas atiende,servicio mas prestado por sede|
+| Nombre |Generar reporte del empleado que mas citas atiende por servicio|
+| Descripción | El sistema busca en persistencia el empleado que mas citas atiende por servicio y por sede. luego devuelve los datos obtenidos nombre del empleado ,identificación ,servicio ,cantidad de citas atendidas y sede luego estos datos se  muestran en pantalla |
+| Datos salida |empleados que mas citas atienden por servicio y por sede |
 | Actor | Empleado|
 | Requerimiento base | RQ-08|
 | Precondiciones | el sistema debe tener almacenados los datos (cantidad de servicios solicitados, tiempo de atención por cada cliente,cantidad de clientes atendidos por empleado)   |
