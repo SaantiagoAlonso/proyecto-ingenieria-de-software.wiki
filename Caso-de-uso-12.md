@@ -15,7 +15,7 @@
 |1. Da clic en el botón terminar cita.|  |
 |    |2. Marcar la cita como terminada.|
 |    |3. Guarda datos de la cita en persistencia (nombre del empleado que atendió la cita, identificación del empleado que atendió ,duración de la cita ).|
-|   |3. Cambiar el estado del empleado como disponible.|
+|   |4. Cambiar el estado del empleado como disponible.|
 
 ## EXCEPCIONES
 |pasos|solucion|
