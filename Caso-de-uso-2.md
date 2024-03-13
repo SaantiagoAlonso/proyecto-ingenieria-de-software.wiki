@@ -16,13 +16,13 @@
 |Actor|Sistema|
 |-------------------|-----------------|
 |1. Hace clic sobre botón generar cita||  
-||2. Se genera una ventana para que el cliente pueda determinar sede, hora y servicio|
-|3. Hace clic sobre confirmar cita||
-||4. Se genera una ventana con texto "cita asignada,hora:00:00,sede:"",serviico:""|
+||2. Se genera una ventana para que el cliente pueda determinar sede, servicio|
+|3. El sistema busca en persistencia disponibilidad  de horarios para la sede y servicio seleccionado por el cliente  ||
+||4.Muestra al cliente los horarios disponibles para la sede y servicio seleccionado|
 ||5. El sistema reserva la hora|
 
 ----------
 ## Excepciones
 |Pasos| Solución|
 |-----|--------|
-|2. No se genera la ventana para determinar sede, hora y servicio|Generar un mensaje en un popup("sistema caído intente mas tarde ")|
+|2. No se genera la ventana para determinar sede,  servicio|Generar un mensaje en un popup("sistema caído intente mas tarde ")|
