@@ -4,7 +4,7 @@
 | Descripción | El sistema busca en persistencia los tiempo de atención de cada cita por sede y luego realiza un promedio. los promedios obtenidos por sede serán mostrados en pantalla |
 | Datos salida |tiempo promedio de las atenciones por sede|
 | Actor | Empleado|
-| Requerimiento base | RQ-08|
+| Requerimiento base | RQ-13|
 | Precondiciones | el sistema debe tener almacenados los datos (cantidad de servicios solicitados, tiempo de atención por cada cliente,cantidad de clientes atendidos por empleado)   |
 | Postcondiciones | |
 | Mockup| N/A|
