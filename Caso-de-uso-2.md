@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Solicitar Cita|
-| Descripción | Permitir al cliente solicitar una cita para recibir servicios, el cliente podrá escoger la sede y servicio.|
+| Descripción | Permitir al cliente solicitar una cita (dando clic en el botón solicitar cita) para recibir servicios ,después el cliente  podrá escoger la sede tendrá 4 opciones (norte, sur centro, aeropuerto) y para servicio tendrá 3 opciones( servicio de caja, asesoría, obtener nuevos productos).|
 | Datos salida | N/A|
 | Actor | Cliente|
 | Requerimiento base |RQ-03 |
