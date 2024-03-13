@@ -4,7 +4,7 @@
 | Descripción |El sistema busca en persistencia los servicios mas utilizados en cada sede y devuelve esta información para ser mostrada en pantalla en la sección de informes |
 | Datos salida | servicio mas utilizado en cada sede |
 | Actor | Empleado |
-| Requerimiento base | RQ-06 |
+| Requerimiento base | RQ-12/13 |
 | Precondiciones |debe haber datos en persistencia sobre las citas (servicio y sede )|
 | Postcondiciones | |
 | Mockup| N/A|
