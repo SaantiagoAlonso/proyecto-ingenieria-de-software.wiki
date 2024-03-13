@@ -1,7 +1,8 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Seleccionar cita|
-| Descripción | Permite al cliente seleccionar una hora para la cita. |
+| Descripción | Permite al cliente seleccionar una hora para la cita para ello se mostrara una lista que se podrá desplegar al hacer clic sobre un botón . esta acción debe ocurrir después de que el sistema haya validado los horarios disponibles para la sede y el servicio escogido por el cliente |
+| Datos entrada | hora en que el cliente dese tomar la cita|
 | Datos salida | Detalles del turno asignado (hora, servicio, sede, empleado).|
 | Actor | Cliente|
 | Requerimiento base |RQ-06|
@@ -14,8 +15,10 @@
 
 |Actor|Sistema|
 |-------------------|-----------------|
-||1. El sistema muestra los horarios.|
-|2. El cliente elije el que mas guste||
+|1.el cliente hace clic sobre seleccionar horario||
+||2. El sistema muestra los horarios en una lista seleccionable .|
+|3. El cliente elije el que mas guste||
+|4.el ciente hace clic sobre confirmar  ||
 ||3. El sistema recibe esa información y la guarda en persistencia|  
 
 
