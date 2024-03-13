@@ -1,12 +1,12 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Terminar Cita |
-| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente lo vuelve a marcar en estado disponible.|
+| Descripción | El empleado termina una cita después de brindar el servicio correspondiente y el sistema automáticamente vuelve a marcar al empleado en estado disponible.|
 | Datos salida | Confirmación de fin de la cita.|
 | Actor | Empleado |
 | Requerimiento base | RQ-11 |
 | Precondiciones | El empleado esta en estado ocupado.|
-| Postcondiciones | La cita se marca como terminada.|
+| Postcondiciones | La cita se marca como terminada, se guardan datos relacionados con la cita en persistencia (duración de la cita, empleado que atando la cita ).|
 | Mockup| N/A|
 
 ## FLUJO
@@ -14,6 +14,7 @@
 |-----|----|
 |1. Da clic en el botón terminar cita.|  |
 |    |2. Marcar la cita como terminada.|
+|    |3. Guarda datos de la cita en persistencia (nombre del empleado que atendió la cita, identificación del empleado que atendió ,duración de la cita ).|
 |   |3. Cambiar el estado del empleado como disponible.|
 
 ## EXCEPCIONES
