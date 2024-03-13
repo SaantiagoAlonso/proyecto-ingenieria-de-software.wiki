@@ -1,7 +1,8 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Reservar Cita en base de datos|
-| Descripción | El sistema recibe la información de la cita programada y la almacena en persistencia.|
+| Descripción | El sistema recibe la información de la cita programada por el cliente como nombre del cliente , sede seleccionada (norte sur,centro aeropuerto), hora y servicio estos datos deben ser  almacenados  en persistencia.|
+| Datos Entrada | nombre del cliente, sede, hora ,servicio |
 | Datos salida | |
 | Actor | Sistema |
 | Requerimiento base | RQ-06|
