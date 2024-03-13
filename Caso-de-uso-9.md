@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Cerrar Automáticamente Cita Inactiva|
-| Descripción | Este caso de uso permite al sistema cerrar la cita después de 3 minutos de espera|
+| Descripción | Este caso de uso permite al sistema cerrar la cita después de 3 minutos de espera. después del cambio de estado de la cita, el empleado quedara como disponible|
 | Datos salida |notificación al empleado de la cancelación de la cita | 
 | Actor | Sistema|
 | Requerimiento base |cerrar cita |
