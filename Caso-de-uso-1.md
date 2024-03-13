@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Registrar Cliente|
-| Descripción | Permitir a un cliente registrarse en el sistema proporcionando la siguiente información : Nombre Completo, Numero de Identificación y Correo Electrónico) |
+| Descripción | Permitir a un cliente registrarse en el sistema proporcionando la siguiente información : Nombre Completo, Numero de Identificación y Correo Electrónico) el cliente digitara estos campos en un formulario. |
 | Datos salida | Confirmación de registro exitoso|
 | Actor | Cliente|
 | Requerimiento base | RQ-02|
