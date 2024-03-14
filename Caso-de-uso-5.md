@@ -1,12 +1,13 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Generar turno|
-| Descripción | El sistema recopila la información del turno generada por el cliente. |
-| Datos salida | |
+| Descripción |El sistema guarda en persistencia la información de la cita generada por el cliente y le asigna un numero. |
+|Datos Entrada | información de la cita: sede,servicio,hora|
+|Datos salida| |
 | Actor | Sistema |
-| Requerimiento base | RQ-08 |
-| Precondiciones | Hay citas en persistencia |
-| Postcondiciones | Un empleado queda con una cita |
+| Requerimiento base | RQ-06 |
+| Precondiciones | el cliente tiene que estar registrado,y haber diligenciado todos los campos para la asignación de citas|
+| Postcondiciones |queda almacenado en persistencia la cita con un numero de cita  asignado|
 | Mockup| N/A|
 
 -------
