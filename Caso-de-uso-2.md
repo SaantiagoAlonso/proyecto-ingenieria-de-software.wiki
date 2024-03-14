@@ -1,13 +1,13 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Solicitar Cita|
-| Descripción | Permitir al cliente solicitar una cita (dando clic en el botón solicitar cita) para recibir servicios ,después el cliente  podrá escoger la sede tendrá 4 opciones (norte, sur centro, aeropuerto) y para servicio tendrá 3 opciones( servicio de caja, asesoría, obtener nuevos productos).|
+| Descripción | permitir al cliente solicitar una cita (dando clic en un botón) para recibir un servicio a escoger ,después el cliente escogerá la sede tendrá 4 opciones (norte, sur centro, aeropuerto) y para servicio tendrá 3 opciones (servicio de caja, asesoría, obtener nuevos productos). El sistema busca en la base de datos del sistema los horarios que se encuentren ocupados para un servicio y una sede seleccionados por el cliente al solicitar una cita. luego devuelve en forma de calendario los horarios disponibles para ese servicio, teniendo en cuenta que el horario de atención es de 8am a 4pm y la duración promedio por cita es de 30 minutos|
 | Datos Entrada | Sede y Servicio |
-| Datos salida | N/A|
-| Actor | Cliente|
-| Requerimiento base |RQ-03 |
+| Datos salida | Fecha, hora, sede, servicio |
+| Actor | Cliente |
+| Requerimiento base | RQ-03 |
 | Precondiciones | El cliente debe estar autenticado.|
-| Postcondiciones | Se genera una solicitud para ver la disponibilidad de horarios.|
+| Postcondiciones | |
 | Mockup| N/A|
 
 -------
