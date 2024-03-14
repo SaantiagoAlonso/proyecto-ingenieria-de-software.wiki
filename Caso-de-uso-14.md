@@ -15,7 +15,8 @@
 |Actor|sistema|
 |-------------------|-----------------|
 |1.hace clic sobre botón generar reporte||
-||2. el sistema hace la búsqueda en persistencia |  
+||2. el sistema hace la búsqueda en persistencia | 
+||3.el sistema realiza promedio de tiempo de atención por cada sede| 
 ||3.se genera una ventana para visualizar datos|
 
 
