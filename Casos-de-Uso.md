@@ -1,8 +1,8 @@
 |Código | Nombre Corto| Prioridad|
 |--------|-------------|----------------|
 |[CU-01](Caso-de-uso-1)|Registrar Cliente | Alta|
-|[CU-02](Caso-de-uso-2)|Solicitar Cita| Alta|
-|[CU-03](Caso-de-uso-3)|Verificar Disponibilidad| Alta|
+|[CU-02](Caso-de-uso-2)|Inicio de sesión | Alta|
+|[CU-03](Caso-de-uso-3)|Generar cita| Alta|
 |[CU-04](Caso-de-uso-4)|Seleccionar cita| Alta|
 |[CU-05](Caso-de-uso-5)|Generar Turno | Alta|
 |[CU-06](Caso-de-uso-6)|Confirmación de Cita| Media|
