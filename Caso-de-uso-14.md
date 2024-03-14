@@ -14,10 +14,10 @@
 
 |Actor|sistema|
 |-------------------|-----------------|
-|1.hace clic sobre botón generar reporte||  
-||2.se genera una ventana para visualizar datos y el reporte obtenido|
-|3. Hace clic sobre descargar||
-||4.se guarda en los archivos del computador el informe obtenido|
+|1.hace clic sobre botón generar reporte||
+||2. el sistema hace la búsqueda en persistencia |  
+||3.se genera una ventana para visualizar datos|
+
 
 ----------
 ## excepciones
