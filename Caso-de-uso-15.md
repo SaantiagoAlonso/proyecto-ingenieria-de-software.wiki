@@ -15,9 +15,8 @@
 |Actor|sistema|
 |-------------------|-----------------|
 |1.hace clic sobre botón generar reporte||  
-||2.se genera una ventana para visualizar datos y el reporte obtenido|
-|3. Hace clic sobre descargar||
-||4.se guarda en los archivos del computador el informe obtenido|
+||2.el sistema hace la búsqueda en persistencia al empleado que mas citas atiende  por servicio y por sede|
+|3. el sistema muestra los resultados en pantalla ||
 
 ----------
 ## excepciones
