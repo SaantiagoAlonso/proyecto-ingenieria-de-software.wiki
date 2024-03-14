@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Seleccionar cita|
-| Descripción | Permite al cliente seleccionar una hora para la cita para ello se mostrara una lista que se podrá desplegar al hacer clic sobre un botón . esta acción debe ocurrir después de que el sistema haya validado los horarios disponibles para la sede y el servicio escogido por el cliente |
+| Descripción | Cuando el cliente seleccione una hora, se habilitara un botón llamado generar turno al hacer clic, se formateara la información de la cita de la siguiente forma: Nombre: x Documento: x Fecha y Hora: yyyy-MM-dd mm:ss Sede: x Servicio: x. y la digitara en un archivo de texto, |
 | Datos entrada | hora en que el cliente dese tomar la cita|
 | Datos salida | Detalles del turno asignado (hora, servicio, sede, empleado).|
 | Actor | Cliente|
