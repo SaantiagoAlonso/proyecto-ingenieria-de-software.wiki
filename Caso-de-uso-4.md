@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Seleccionar cita|
-| Descripción | Cuando el cliente seleccione una hora, se habilitara un botón llamado generar turno al hacer clic, se formateara la información de la cita de la siguiente forma: Nombre: x Documento: x Fecha y Hora: yyyy-MM-dd mm:ss Sede: x Servicio: x. Luego en una ventana emergente saldrá un resumen con los datos de la cita (Fecha, hora, lugar, servicio, nombre del cliente, id del cliente) Y después digitara esa información en un archivo de texto, para luego ejecutarlo como script y almacenarlo en persistencia. |
+| Descripción | Cuando el cliente seleccione una hora, se habilitara un botón llamado generar turno al hacer clic, se formateara la información de la cita de la siguiente forma: Nombre: x Documento: x Fecha y Hora: yyyy-MM-dd mm:ss Sede: x Servicio: x. Luego en una ventana emergente saldrá un resumen con los datos de la cita (Fecha, hora, lugar, servicio, nombre del cliente, id del cliente) Y después digitara esa información en un archivo de texto.|
 | Datos entrada | hora seleccionada por el cliente. |
 | Datos salida | Detalles del turno asignado (hora, servicio, sede, empleado), Archivo de texto con los datos.|
 | Actor | Cliente|
