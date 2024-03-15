@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre |Notificar Cierre Automático de Cita |
-| Descripción |Este caso de uso permite notificar al cliente por medio del correo electrónico suministrado que ha perdido su cita al no presentarse en los tiempos establecidos|
+| Descripción |permite al sistema enviar una notificación por correo electrónico al cliente que ha perdido su cita debido a su ausencia en los tiempos establecidos. El sistema realiza un seguimiento de las citas programadas y verifica si el cliente se presentó en el tiempo programado. En caso de que el cliente no se presente a la cita en el horario acordado, el sistema genera automáticamente un correo electrónico de notificación utilizando la dirección de correo electrónico proporcionada durante la programación de la cita. 
 | Datos salida |correo electrónico con notificación de cierre | 
 | Actor |Cliente|
 | Requerimiento base |RQ-06|
