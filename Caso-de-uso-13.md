@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Generar reporte del servicio mas usado por sede |
-| Descripción |El sistema busca en persistencia los servicios mas utilizados en cada sede y devuelve esta información para ser mostrada en pantalla en la sección de informes |
+| Descripción |El sistema busca en persistencia he identifica los servicios más utilizados en cada una de las sedes. Una vez que se obtiene esta información, el sistema devuelve una lista con los datos obtenidos y posteriormente la presenta en pantalla en la sección de informes|
 | Datos salida | servicio mas utilizado en cada sede |
 | Actor | Empleado |
 | Requerimiento base | RQ-12/13 |
