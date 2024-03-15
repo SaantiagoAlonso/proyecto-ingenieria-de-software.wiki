@@ -1,7 +1,7 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Generar reporte del tiempo promedio de cita por sede |
-| Descripción | El sistema busca en persistencia los tiempo de atención de cada cita por sede y luego realiza un promedio. los promedios obtenidos por sede serán mostrados en pantalla |
+| Descripción |El sistema realiza una búsqueda en la base de datos para obtener los tiempos de atención de cada cita registrada, clasificados por sede. Una vez recopilados estos datos, el sistema calcula el tiempo promedio de atención para cada sede usando los tiempos de atención de todas las citas realizadas en esa ubicación. Posteriormente, el sistema presenta los tiempos promedio de atención por sede en pantalla en la sección de informes  |
 | Datos salida |tiempo promedio de las atenciones por sede|
 | Actor | Empleado|
 | Requerimiento base | RQ-13|
