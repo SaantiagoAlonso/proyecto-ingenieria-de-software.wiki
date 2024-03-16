@@ -1,13 +1,13 @@
 | Campo | Información|
 |--------|-----------|
-| Nombre | Reservar Cita en base de datos|
-| Descripción | El sistema recibe la información de la cita programada por el cliente como nombre del cliente , sede seleccionada (norte sur,centro aeropuerto), hora y servicio estos datos deben ser  almacenados  en persistencia.|
-| Datos Entrada | nombre del cliente, sede, hora ,servicio |
-| Datos salida | |
+| Nombre | Asignar cita a un empleado|
+| Descripción | el sistema recibe la cita y hace los siguientes procedimientos: Filtrar por sede y luego servicio, luego mira por empleados disponibilidad horaria para asignarle la cita, el trabajador tendrá una tabla donde tiene 3 columnas (Hora/Estado: que tiene 2 posibles valores: Ocupado y libre/Turno) por cada media hora es una fila; después el sistema tendrá que buscar empleado por empleado en las filas de hora buscando la disponibilidad para la nueva cita que llego al sistema y cuando encuentre el espacio debe fijarse por la columna de la hora donde debe reemplazar el estado libre por estado ocupado y la columna de turno asignar el turno de la cita que llega.|
+| Datos Entrada | Archivos de texto con datos de la cita. |
+| Datos salida | N/A |
 | Actor | Sistema |
 | Requerimiento base | RQ-06|
 | Precondiciones | Un cliente genero una cita. |
-| Postcondiciones | Queda la cita en persistencia. |
+| Postcondiciones | Queda una cita asignada a un empleado. |
 | Mockup| N/A|
 
 -------
