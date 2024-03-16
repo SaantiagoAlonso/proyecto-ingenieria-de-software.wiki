@@ -7,7 +7,7 @@
 |[CU-05](Caso-de-uso-5)|Almacenamiento En Persistencia| Alta|
 |[CU-06](Caso-de-uso-6)|Confirmación de Cita| Media|
 |[CU-07](Caso-de-uso-7)|Reservar cita en la base de datos| Alta |
-|[CU-08](Caso-de-uso-8)|Asignar turno a empleado | Alta |
+
 |[CU-09](Caso-de-uso-9)|Cerrar Automáticamente Cita Inactiva | Alta|
 |[CU-10](Caso-de-uso-10)|Notificar Cierre Automático de Cita | Media|
 |[CU-11](Caso-de-uso-11)|Inicio cita | Alta|
