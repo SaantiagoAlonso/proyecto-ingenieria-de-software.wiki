@@ -1,12 +1,13 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Cerrar Automáticamente Cita Inactiva|
-| Descripción | Este caso de uso permite al sistema cerrar la cita después de 3 minutos de espera. después del cambio de estado de la cita, el empleado quedara como disponible|
-| Datos salida |notificación al empleado de la cancelación de la cita | 
-| Actor | Sistema|
-| Requerimiento base |cerrar cita |
-| Precondiciones | haber transcurrido tres minutos|
-| Postcondiciones ||
+| Descripción | Cuando una cita no se marca como iniciada 3 minutos después de la hora de inicio de la cita automáticamente se toma como cancelada y se procede a salirle una ventana al empelado para escribir observaciones de la cita, donde el podrá escribir que el cliente no se presento a la cita y marcar su estado como libre.|
+| Datos salida | N/A | 
+| Datos entrada | Mensaje de observaciones |
+| Actor | Empleado |
+| Requerimiento base | |
+| Precondiciones | Haber transcurrido tres minutos. El empleado tiene una cita en esa hora. No presionar el botón de inicio de cita|
+| Postcondiciones | Cambio de estado en el empleado |
 | Mockup| N/A|
 
 -------
