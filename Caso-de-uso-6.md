@@ -1,12 +1,13 @@
 | Campo | Información|
 |--------|-----------|
 | Nombre | Enviar Confirmación por Correo Electrónico|
-| Descripción | Este caso de uso permite al sistema enviar automáticamente un correo electrónico de confirmación al cliente con los detalles de la cita tales como hora,sede,servicio, después de que se ha asignado un turno.|
-| Datos salida | Confirmación de cita por medio del correo electrónico.|
+| Descripción | Una vez generado el archivo con la información del turno mediante un correo electrónico se enviara toda la información relacionada con la cita al cliente: Nombre,Id del cliente, Fecha y hora de la cita, fecha y hora de la solicitud, tipo de servicio y el turno asignado a esta.|
+| Datos entrada | Nombre,Id del cliente, Fecha y hora de la cita, fecha y hora de la solicitud, tipo de servicio y turno.|
+| Datos salida | N/A|
 | Actor | Sistema |
 | Requerimiento base | RQ-09|
-| Precondiciones | El Cliente proporciono un Correo Electrónico. Se ha asignado la cita al cliente.|
-| Postcondiciones ||
+| Precondiciones | El Cliente proporciono un Correo Electrónico, se ha generado el archivo de información de la cita.|
+| Postcondiciones | Un correo de confirmación para el cliente. |
 | Mockup| N/A|
 
 -------
