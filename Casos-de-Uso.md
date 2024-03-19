@@ -4,11 +4,8 @@
 |[CU-02](Caso-de-uso-2)|Iniciar Sesion | Alta|
 |[CU-03](Caso-de-uso-3)|Solicitar cita| Alta|
 |[CU-04](Caso-de-uso-4)|Seleccionar cita| Alta|
-|[CU-05](Caso-de-uso-5)|Almacenamiento En Persistencia| Alta|
 |[CU-06](Caso-de-uso-6)|Confirmación de Cita| Media|
-|[CU-07](Caso-de-uso-7)|Reservar cita en la base de datos| Alta |
 |[CU-09](Caso-de-uso-9)|Cerrar Automáticamente Cita Inactiva | Alta|
-|[CU-10](Caso-de-uso-10)|Notificar Cierre Automático de Cita | Media|
 |[CU-11](Caso-de-uso-11)|Inicio cita | Alta|
 |[CU-12](Caso-de-uso-12)|Terminar Cita | Alta|
 |[CU-13](Caso-de-uso-13)|Generar reporte del servicio mas usado por sede| Alta|
