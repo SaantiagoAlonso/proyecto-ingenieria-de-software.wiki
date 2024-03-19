@@ -7,4 +7,7 @@
 * [Casos de uso](Casos-de-Uso)
 ---------
 ## Diseño UML
-* [Diseño UML](Diseño-UML)
+* [Diagrama de Casos de Uso] (diagrama-de-casos-de-uso)
+* [Diagrama de Clases] (diagrama-de-clases)
+* [Diagrama de Secuencia] (diagrama-de-secuencia)
+* [Modelo Entidad Relacion] (modelo-entidad-relacion)
