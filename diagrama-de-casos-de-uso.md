@@ -1,1 +1,2 @@
-![Diagrama de caso de uso](https://github.com/SaantiagoAlonso/proyecto-ingenieria-de-software/assets/158789391/c5aca4ba-582a-4619-a806-9ca92dd66c79)
+
+![Diagrama de caso de uso 2](https://github.com/SaantiagoAlonso/proyecto-ingenieria-de-software/assets/158789391/b08602d1-d008-4a4d-b897-24e2f0fb7e2c)
