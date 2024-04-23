@@ -1,6 +1,7 @@
 ## Modelo Conceptual
 * [Enunciado del Proyecto](enunciado-del-proyecto)
 * [Modelo Conceptual](modelo-conceptual)
+* [Flujo de Trabajo](flujo-trabajo)
 ----------
 ## Análisis
 * [Requerimientos](requerimientos)
